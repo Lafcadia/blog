@@ -29,7 +29,7 @@ Current Co-Leader/President of [Team OblivionOcean](https://www.oblivionocean.to
 
 2020 - 2021 年退网，当时境况见[《十三而立》](https://chuishen.xyz/01/Thirteen/)。
 
-2022 年重建博客，域名沿用至今。结识 [Fgaoxing](https://www.yt-blog.top/)。加入了[瞳星阁](https://github.com/tongstarge)，这个组织现在已经停止运行。建立[玄云海](https://github.com/OblivionOcean/)，职位为社长。开启《白银树之恋》系列(现载于 [Legacy](https://legacy.chuishen.xyz/) 站)，且并未完结。
+2022 年重建博客，域名沿用至今。结识 [Fgaoxing](https://fgx0.cn/)。加入了[瞳星阁](https://github.com/tongstarge)，这个组织现在已经停止运行。建立[玄云海](https://github.com/OblivionOcean/)，职位为社长。开启《白银树之恋》系列(现载于 [Legacy](https://legacy.chuishen.xyz/) 站)，且并未完结。
 
 2023 年开启《御伽之国的鬼岛》系列 (第一次被批评)，同年完结(现载于 [Legacy](https://legacy.chuishen.xyz/) 站)。同年开启[《寂白之间》](https://chuishen.xyz/tags/%E5%AF%82%E7%99%BD%E4%B9%8B%E9%97%B4/)系列，上半卷已完结，下半卷正在更新，载于此站。进入杭州外国语学校就读高中。随团队一起获得VEX机器人亚洲公开赛二等奖。
 
